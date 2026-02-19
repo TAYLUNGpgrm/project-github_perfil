@@ -1,0 +1,17 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+.container {
+    width:  100%;
+    max-width: 960px;
+    margin: 0 auto;
+}
+
+:root {
+    --corPrincipal: #3e91a4a9;
+    --corSecundaria: #111;
+}
